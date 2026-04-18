@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="c0208511c4a241fbb27319f94da4a276" Name="Diagram1">
+        <EntityTypeShape EntityType="OboiStoreModel.Ed_izm" Width="1.5" PointX="0.75" PointY="7.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.Manager" Width="1.5" PointX="5.25" PointY="8.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.Material" Width="1.5" PointX="3" PointY="8.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.Material_type" Width="1.5" PointX="0.75" PointY="10.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.Order" Width="1.5" PointX="7.5" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.OrderDetails" Width="1.5" PointX="5.25" PointY="3.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.Partners" Width="1.5" PointX="5.25" PointY="12.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.Partners_type" Width="1.5" PointX="3" PointY="13.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.Product" Width="1.5" PointX="3" PointY="3.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.Product_material" Width="1.5" PointX="5.25" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.Product_type" Width="1.5" PointX="0.75" PointY="4" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.sysdiagrams" Width="1.5" PointX="7.75" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="OboiStoreModel.User" Width="1.5" PointX="7.75" PointY="9.875" IsExpanded="true" />
+        <AssociationConnector Association="OboiStoreModel.FK_Material_Ed_izm" ManuallyRouted="false" />
+        <AssociationConnector Association="OboiStoreModel.FK_Order_Manager" ManuallyRouted="false" />
+        <AssociationConnector Association="OboiStoreModel.FK_Material_Material_type" ManuallyRouted="false" />
+        <AssociationConnector Association="OboiStoreModel.FK_Product_material_Material" ManuallyRouted="false" />
+        <AssociationConnector Association="OboiStoreModel.FK_Order_OrderDetails" ManuallyRouted="false" />
+        <AssociationConnector Association="OboiStoreModel.FK_Order_Partners" ManuallyRouted="false" />
+        <AssociationConnector Association="OboiStoreModel.FK_OrderDetails_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="OboiStoreModel.FK_Partners_Partners_type" ManuallyRouted="false" />
+        <AssociationConnector Association="OboiStoreModel.FK_Product_material_Product" ManuallyRouted="false" />
+        <AssociationConnector Association="OboiStoreModel.FK_Product_Product_type" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
